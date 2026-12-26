@@ -40,4 +40,12 @@ export type HoldingPage = {
   openToOthers: boolean
 }
 
-export const holdingPage: HoldingPage | null = null
+export const holdingPage: HoldingPage | null = {
+  domain: 'birthfree.org',
+  originalUser: 'Birth Free, Inc., in Petaluma, California',
+  appliedOn: 'July 2017',
+  originalUse: '',
+  lastSeenWorking: '',
+  archiveUrl: '',
+  openToOthers: true,
+}
